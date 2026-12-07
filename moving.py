@@ -1,8 +1,7 @@
 import numpy as np
 from configs import SQ_SIZE, WHITE
-from core import TEAM1, TEAM2, TRAPS, redraw_window
+from game_constants import TEAM1, TEAM2, TRAPS
 from victories import check_Victories
-import pygame
 weights = {
     1: 1,  # Conejo dorado
     2: 2,  # Gato dorado
@@ -20,6 +19,8 @@ weights = {
 
 
 def applly_one_animated_move(board, move, WIN, matrix_moviment, turn, moves):
+    import pygame
+    from core import redraw_window
     fromPiece, toPiece = move
     prevRow, prevCol = fromPiece
     newRow, newCol = toPiece

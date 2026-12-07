@@ -1,5 +1,5 @@
 from configs import ROWS
-from core import TEAM1, TEAM2
+from game_constants import TEAM1, TEAM2
 
 def check_Victories(board):
     # Verificar victoria por alcanzar el objetivo

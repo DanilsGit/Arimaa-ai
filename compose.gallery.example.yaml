@@ -1,0 +1,4 @@
+# Ejemplo para una galería que incluye los Compose de sus proyectos.
+# Ajusta la ruta si este archivo está fuera del repositorio.
+include:
+  - path: ./compose.yaml

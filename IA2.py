@@ -1,7 +1,7 @@
 import numpy as np
 from victories import check_Victories
 from moving import get_valit_moves, get_push_pull_moves, get_piece_to_attack, fall_in_trap
-from core import TEAM1, TEAM2, TRAPS
+from game_constants import TEAM1, TEAM2, TRAPS
 import time
 
 def applly_one_move(board, move):

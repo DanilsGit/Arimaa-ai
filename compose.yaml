@@ -1,0 +1,6 @@
+services:
+  arimaa:
+    build: .
+    ports:
+      - "${ARIMAA_BIND_ADDRESS:-127.0.0.1}:${ARIMAA_PORT:-8000}:8000"
+    restart: unless-stopped
